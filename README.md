@@ -75,8 +75,8 @@ Each project demonstrates core web development skills — from **HTML & CSS basi
 
 ## 📬 Connect with Me  
 
-- **LinkedIn:** [Your LinkedIn Profile](#)  
-- **GitHub:** [Your GitHub Profile](#)  
+- **LinkedIn:** [(https://www.linkedin.com/in/anshika-patel-60ad)](#)  
+- **GitHub:** [https://github.com/anshika-patel383](#)  
 
 ---
 
