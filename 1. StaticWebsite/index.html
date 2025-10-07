@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Roast & Rise — Coffee House</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- local CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Roast & Rise</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <!-- IMPORTANT: href is menu.html and class is menu-link -->
+        <a href="menu.html" class="menu-link">Menu</a>
+        <a href="#how" class="scroll-link">How to use</a>
+        <a href="#testimonials" class="scroll-link">Testimonials</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="reveal">Wake up to better coffee</h1>
+          <p class="lead reveal">Single-origin beans, handcrafted drinks, and cozy vibes. Brewed to make your mornings brighter.</p>
+          <div class="hero-ctas reveal">
+            <a class="btn" href="menu.html">Explore the menu</a>
+            <a class="btn ghost" href="#how">How it works</a>
+          </div>
+
+          <div class="stats reveal">
+            <div>
+              <strong>120+</strong>
+              <span>Origin varieties</span>
+            </div>
+            <div>
+              <strong>10K+</strong>
+              <span>Happy sips</span>
+            </div>
+            <div>
+              <strong>4.9</strong>
+              <span>Average rating</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <!-- Decorative coffee cup SVG with steam -->
+          <svg class="cup" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0" stop-color="#8b5e3c"/>
+                <stop offset="1" stop-color="#d7a86e"/>
+              </linearGradient>
+            </defs>
+            <g transform="translate(20,20)">
+              <ellipse cx="80" cy="74" rx="62" ry="24" fill="url(#g1)" opacity="0.95"/>
+              <path d="M16 74 q0 30 64 30 q64 0 64 -30 z" fill="#ffffff22"/>
+              <path d="M130 60 q22 0 22 18 q0 26 -34 28" stroke="#7a4f32" stroke-width="6" fill="none" stroke-linecap="round"/>
+              <g class="steam" transform="translate(30,6)" opacity="0.9">
+                <path d="M20 8 q10 -24 24 0" stroke="#fff6" stroke-width="3" fill="none"/>
+                <path d="M40 8 q10 -18 18 0" stroke="#fff6" stroke-width="2" fill="none" opacity="0.8"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features container reveal-section">
+      <h2 class="section-title">What makes us special</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Ethically Sourced</h3>
+          <p>We work directly with farmers and pay fair prices for exceptional beans.</p>
+        </article>
+        <article class="card">
+          <h3>Barista Craft</h3>
+          <p>Trained baristas handcraft each cup — precision, love, and the perfect crema.</p>
+        </article>
+        <article class="card">
+          <h3>Cozy Ambience</h3>
+          <p>Designed spaces for work, meetups, and slow mornings.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- MENU PREVIEW -->
+    <section class="menu-preview container reveal-section" id="menu">
+      <div class="menu-head">
+        <h2>Fan favorites</h2>
+        <a class="link" href="menu.html">View full menu →</a>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+        <!-- Filled by JS -->
+      </div>
+    </section>
+
+    <!-- HOW TO USE -->
+    <section class="how container reveal-section" id="how">
+      <h2 class="section-title">How to enjoy Roast & Rise</h2>
+      <div class="how-grid">
+        <div class="how-step">
+          <div class="num">1</div>
+          <h4>Choose from the menu</h4>
+          <p>Browse single-origin coffees, lattes, cold brews or chef specials.</p>
+        </div>
+        <div class="how-step">
+          <div class="num">2</div>
+          <h4>Customize your cup</h4>
+          <p>Pick milk, sweetness, and extras — we make it how you like.</p>
+        </div>
+        <div class="how-step">
+          <div class="num">3</div>
+          <h4>Savour the moment</h4>
+          <p>Grab a seat, enjoy the aroma, or take your brew to-go.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials container reveal-section" id="testimonials">
+      <h2 class="section-title">What customers say</h2>
+      <div class="testimonial-wrap">
+        <button class="thumb prev" aria-label="previous">‹</button>
+        <div class="testimonial-slider" id="testimonialSlider">
+          <!-- slides from JS -->
+        </div>
+        <button class="thumb next" aria-label="next">›</button>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq container reveal-section" id="faq">
+      <h2 class="section-title">Frequently asked questions</h2>
+      <div class="faqs">
+        <div class="faq-item">
+          <button class="q">Do you have decaf options? <span class="plus">+</span></button>
+          <div class="a">Yes — we offer decaf espresso and decaf filter options.</div>
+        </div>
+        <div class="faq-item">
+          <button class="q">Can I get plant-based milk? <span class="plus">+</span></button>
+          <div class="a">We provide almond, oat, and soy milk at no extra charge.</div>
+        </div>
+        <div class="faq-item">
+          <button class="q">Do you ship beans? <span class="plus">+</span></button>
+          <div class="a">Yes — we ship ground and whole beans across the country.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA / Newsletter -->
+    <section class="cta container reveal-section">
+      <div class="cta-inner">
+        <h3>Get our monthly roast guide</h3>
+        <p>Tips, offers and new blends delivered to your inbox.</p>
+        <form id="newsletter" class="newsletter" onsubmit="return false;">
+          <input id="nn" type="email" placeholder="Your email" required>
+          <button class="btn">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Roast & Rise — Made with ☕</p>
+      
+    </div>
+  </footer>
+
+  <button id="toTop" title="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
